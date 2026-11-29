@@ -18,8 +18,8 @@ A collection of wallpapers I've found or decided were too good to leave sitting 
   <a href="./Black%20Hole.png">
     <img src="./Black%20Hole.png" width="30%" alt="Black Hole">
   </a>
-  <a href="./Cloudy%20Quasar.png">
-    <img src="./Cloudy%20Quasar.png" width="30%" alt="Cloudy Quasar">
+  <a href="./Porche%20911.png">
+    <img src="./Porche%20911.png" width="30%" alt="Porche 911">
   </a>
   <a href="./Ringed%20Earth.jpg">
     <img src="./Ringed%20Earth.jpg" width="30%" alt="Ringed Earth">
@@ -30,8 +30,8 @@ A collection of wallpapers I've found or decided were too good to leave sitting 
   <a href="./Galaxies.png">
     <img src="./Galaxies.png" width="30%" alt="Galaxies">
   </a>
-  <a href="./Flying%20Dinosaurs.png">
-    <img src="./Flying%20Dinosaurs.png" width="30%" alt="Flying Dinosaurs">
+  <a href="./Parallel%20Pulse.png">
+    <img src="./Parallel%20Pulse.png" width="30%" alt="Parallel Pulse">
   </a>
   <a href="./solar%20system.png">
     <img src="./solar%20system.png" width="30%" alt="Solar System">
@@ -446,6 +446,38 @@ A collection of wallpapers I've found or decided were too good to leave sitting 
         <img src="./Zoomed out Hello.png" width="250" alt="Zoomed out Hello">
         <br>
         <b>Zoomed out Hello</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./Beacon of Hope.png">
+        <img src="./Beacon of Hope.png" width="250" alt="Beacon of Hope">
+        <br>
+        <b>Beacon of Hope</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="Beacon of Light.png">
+        <img src="Beacon of Light.png" width="250" alt="Beacon of Light">
+        <br>
+        <b>Beacon of Light</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="./Parallel Pulse.png">
+        <img src="./Parallel Pulse.png" width="250" alt="Parallel Pulse">
+        <br>
+        <b>Parallel Pulse</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./Porche 911.png">
+        <img src="./Porche 911.png" width="250" alt="Porche 911">
+        <br>
+        <b>Porche 911</b>
       </a>
     </td>
   </tr>
