@@ -465,10 +465,10 @@ A collection of wallpapers I've found or decided were too good to leave sitting 
       </a>
     </td>
     <td align="center">
-      <a href="./Parallel Pulse.png">
-        <img src="./Parallel Pulse.png" width="250" alt="Parallel Pulse">
+      <a href="./Beacon of Night.png">
+        <img src="./Beacon of Night.png" width="250" alt="Beacon of Night">
         <br>
-        <b>Parallel Pulse</b>
+        <b>Beacon of Night</b>
       </a>
     </td>
   </tr>
@@ -478,6 +478,52 @@ A collection of wallpapers I've found or decided were too good to leave sitting 
         <img src="./Porche 911.png" width="250" alt="Porche 911">
         <br>
         <b>Porche 911</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="./Parallel Pulse.png">
+        <img src="./Parallel Pulse.png" width="250" alt="Parallel Pulse">
+        <br>
+        <b>Parallel Pulse</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="./Draconic Dusk.png">
+        <img src="./Draconic Dusk.png" width="250" alt="Draconic Dusk">
+        <br>
+        <b>Draconic Dusk</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./Minimal Whitescape.png">
+        <img src="./Minimal Whitescape.png" width="250" alt="Minimal Whitescape">
+        <br>
+        <b>Minimal Whitescape</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="./Moonlit Leviathan.png">
+        <img src="./Moonlit Leviathan.png" width="250" alt="Moonlit Leviathan">
+        <br>
+        <b>Moonlit Leviathan</b>
+      </a>
+    </td>
+    <td align="center">
+      <a href="./Spectral Hills.png">
+        <img src="./Spectral Hills.png" width="250" alt="Spectral Hills">
+        <br>
+        <b>Spectral Hills</b>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="./Warning Whaley.png">
+        <img src="./Warning Whaley.png" width="250" alt="Warning Whaley">
+        <br>
+        <b>Warning Whaley</b>
       </a>
     </td>
   </tr>
